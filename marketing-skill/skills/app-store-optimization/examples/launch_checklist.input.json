@@ -1,0 +1,28 @@
+{
+  "platform": "both",
+  "app_info": {
+    "name": "TaskFlow",
+    "category": "Productivity",
+    "target_audience": "busy professionals and teams"
+  },
+  "launch_date": "2027-02-02",
+  "current_date": "2026-12-15",
+  "include_timing": true,
+  "include_seasonal": true,
+  "compliance": {
+    "platform": "apple",
+    "app_data": {
+      "privacy_policy_url": "https://example.com/privacy",
+      "age_rating": "4+",
+      "has_in_app_purchases": true
+    }
+  },
+  "update_plan": {
+    "current_version": "1.0.0",
+    "planned_features": [
+      "Dark mode",
+      "Recurring tasks"
+    ],
+    "update_frequency": "monthly"
+  }
+}

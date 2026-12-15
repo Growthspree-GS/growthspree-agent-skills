@@ -1,0 +1,28 @@
+{
+  "name": "growthspree-agent-skills",
+  "owner": {
+    "name": "GrowthSpree",
+    "url": "https://www.growthspreeofficial.com"
+  },
+  "metadata": {
+    "description": "GrowthSpree's agent-skills library for B2B SaaS growth marketing. Some skills are adapted from MIT-licensed open-source skills; see IMPORTED_SKILLS.md and THIRD_PARTY_NOTICES.md.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "growthspree-marketing-skills",
+      "source": "./marketing-skill",
+      "description": "GrowthSpree marketing skills. Includes app-store-optimization: App Store and Google Play keyword research, metadata, competitor analysis, A/B tests, reviews, launches, localisation and store-funnel-to-pipeline measurement.",
+      "version": "1.0.0",
+      "author": {
+        "name": "GrowthSpree",
+        "url": "https://www.growthspreeofficial.com"
+      },
+      "homepage": "https://github.com/Growthspree-GS/growthspree-agent-skills/tree/main/marketing-skill",
+      "repository": "https://github.com/Growthspree-GS/growthspree-agent-skills",
+      "license": "MIT",
+      "keywords": ["marketing", "aso", "app-store-optimization", "google-play", "app-store", "pipeline"],
+      "category": "marketing"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "test_type": "icon",
+  "hypothesis": "If we switch to a bolder, high-contrast icon, install conversion will rise by 10% because it stands out in search results.",
+  "variant_a": {
+    "name": "Current icon",
+    "description": "Muted blue checkmark"
+  },
+  "variant_b": {
+    "name": "Bold icon",
+    "description": "High-contrast orange checkmark"
+  },
+  "baseline_conversion": 0.05,
+  "minimum_detectable_effect": 0.1,
+  "confidence_level": "high",
+  "power": 0.8
+}

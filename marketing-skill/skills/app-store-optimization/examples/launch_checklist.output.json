@@ -1,0 +1,493 @@
+{
+  "tool": "launch_checklist",
+  "version": "1.0.0",
+  "warnings": [],
+  "result": {
+    "checklist": {
+      "app_info": {
+        "name": "TaskFlow",
+        "category": "Productivity",
+        "target_audience": "busy professionals and teams"
+      },
+      "launch_date": "2027-02-02",
+      "checklists": {
+        "apple": [
+          {
+            "category": "App Store Connect Setup",
+            "items": [
+              {
+                "task": "App Store Connect account created",
+                "status": "pending"
+              },
+              {
+                "task": "App bundle ID registered",
+                "status": "pending"
+              },
+              {
+                "task": "App Privacy declarations completed",
+                "status": "pending"
+              },
+              {
+                "task": "Age rating questionnaire completed",
+                "status": "pending"
+              }
+            ]
+          },
+          {
+            "category": "Metadata (Apple)",
+            "items": [
+              {
+                "task": "App title (30 chars max)",
+                "status": "pending"
+              },
+              {
+                "task": "Subtitle (30 chars max)",
+                "status": "pending"
+              },
+              {
+                "task": "Promotional text (170 chars max)",
+                "status": "pending"
+              },
+              {
+                "task": "Description (4000 chars max)",
+                "status": "pending"
+              },
+              {
+                "task": "Keywords (100 chars, comma-separated)",
+                "status": "pending"
+              },
+              {
+                "task": "Category selection (primary + secondary)",
+                "status": "pending"
+              }
+            ]
+          },
+          {
+            "category": "Visual Assets (Apple)",
+            "items": [
+              {
+                "task": "App icon (1024x1024px)",
+                "status": "pending"
+              },
+              {
+                "task": "Screenshots (iPhone 6.7\" required)",
+                "status": "pending"
+              },
+              {
+                "task": "Screenshots (iPhone 5.5\" required)",
+                "status": "pending"
+              },
+              {
+                "task": "Screenshots (iPad Pro 12.9\" if iPad app)",
+                "status": "pending"
+              },
+              {
+                "task": "App preview video (optional but recommended)",
+                "status": "pending"
+              }
+            ]
+          },
+          {
+            "category": "Technical Requirements (Apple)",
+            "items": [
+              {
+                "task": "Build uploaded to App Store Connect",
+                "status": "pending"
+              },
+              {
+                "task": "TestFlight testing completed",
+                "status": "pending"
+              },
+              {
+                "task": "App tested on required iOS versions",
+                "status": "pending"
+              },
+              {
+                "task": "Crash-free rate > 99%",
+                "status": "pending"
+              },
+              {
+                "task": "All links in app/metadata working",
+                "status": "pending"
+              }
+            ]
+          },
+          {
+            "category": "Legal & Privacy (Apple)",
+            "items": [
+              {
+                "task": "Privacy Policy URL provided",
+                "status": "pending"
+              },
+              {
+                "task": "Terms of Service URL (if applicable)",
+                "status": "pending"
+              },
+              {
+                "task": "Data collection declarations accurate",
+                "status": "pending"
+              },
+              {
+                "task": "Third-party SDKs disclosed",
+                "status": "pending"
+              }
+            ]
+          }
+        ],
+        "google": [
+          {
+            "category": "Play Console Setup",
+            "items": [
+              {
+                "task": "Google Play Console account created",
+                "status": "pending"
+              },
+              {
+                "task": "Developer profile completed",
+                "status": "pending"
+              },
+              {
+                "task": "Payment merchant account linked (if paid app)",
+                "status": "pending"
+              },
+              {
+                "task": "Content rating questionnaire completed",
+                "status": "pending"
+              }
+            ]
+          },
+          {
+            "category": "Metadata (Google)",
+            "items": [
+              {
+                "task": "App title (30 chars max)",
+                "status": "pending"
+              },
+              {
+                "task": "Short description (80 chars max)",
+                "status": "pending"
+              },
+              {
+                "task": "Full description (4000 chars max)",
+                "status": "pending"
+              },
+              {
+                "task": "Category selection",
+                "status": "pending"
+              },
+              {
+                "task": "Tags (up to 5)",
+                "status": "pending"
+              }
+            ]
+          },
+          {
+            "category": "Visual Assets (Google)",
+            "items": [
+              {
+                "task": "App icon (512x512px)",
+                "status": "pending"
+              },
+              {
+                "task": "Feature graphic (1024x500px)",
+                "status": "pending"
+              },
+              {
+                "task": "Screenshots (2-8 required, phone)",
+                "status": "pending"
+              },
+              {
+                "task": "Screenshots (tablet, if applicable)",
+                "status": "pending"
+              },
+              {
+                "task": "Promo video (YouTube link, optional)",
+                "status": "pending"
+              }
+            ]
+          },
+          {
+            "category": "Technical Requirements (Google)",
+            "items": [
+              {
+                "task": "APK/AAB uploaded to Play Console",
+                "status": "pending"
+              },
+              {
+                "task": "Internal testing completed",
+                "status": "pending"
+              },
+              {
+                "task": "App tested on required Android versions",
+                "status": "pending"
+              },
+              {
+                "task": "Target API level meets requirements",
+                "status": "pending"
+              },
+              {
+                "task": "All permissions justified",
+                "status": "pending"
+              }
+            ]
+          },
+          {
+            "category": "Legal & Privacy (Google)",
+            "items": [
+              {
+                "task": "Privacy Policy URL provided",
+                "status": "pending"
+              },
+              {
+                "task": "Data safety section completed",
+                "status": "pending"
+              },
+              {
+                "task": "Ads disclosure (if applicable)",
+                "status": "pending"
+              },
+              {
+                "task": "In-app purchase disclosure (if applicable)",
+                "status": "pending"
+              }
+            ]
+          }
+        ],
+        "universal": [
+          {
+            "category": "Pre-Launch Marketing",
+            "items": [
+              {
+                "task": "Landing page created",
+                "status": "pending"
+              },
+              {
+                "task": "Social media accounts setup",
+                "status": "pending"
+              },
+              {
+                "task": "Press kit prepared",
+                "status": "pending"
+              },
+              {
+                "task": "Beta tester feedback collected",
+                "status": "pending"
+              },
+              {
+                "task": "Launch announcement drafted",
+                "status": "pending"
+              }
+            ]
+          },
+          {
+            "category": "ASO Preparation",
+            "items": [
+              {
+                "task": "Keyword research completed",
+                "status": "pending"
+              },
+              {
+                "task": "Competitor analysis done",
+                "status": "pending"
+              },
+              {
+                "task": "A/B test plan created for post-launch",
+                "status": "pending"
+              },
+              {
+                "task": "Analytics tracking configured",
+                "status": "pending"
+              }
+            ]
+          },
+          {
+            "category": "Quality Assurance",
+            "items": [
+              {
+                "task": "All core features tested",
+                "status": "pending"
+              },
+              {
+                "task": "User flows validated",
+                "status": "pending"
+              },
+              {
+                "task": "Performance testing completed",
+                "status": "pending"
+              },
+              {
+                "task": "Accessibility features tested",
+                "status": "pending"
+              },
+              {
+                "task": "Security audit completed",
+                "status": "pending"
+              }
+            ]
+          },
+          {
+            "category": "Support Infrastructure",
+            "items": [
+              {
+                "task": "Support email/system setup",
+                "status": "pending"
+              },
+              {
+                "task": "FAQ page created",
+                "status": "pending"
+              },
+              {
+                "task": "Documentation for users prepared",
+                "status": "pending"
+              },
+              {
+                "task": "Team trained on handling reviews",
+                "status": "pending"
+              }
+            ]
+          }
+        ]
+      },
+      "timeline": [
+        {
+          "date": "2026-11-04",
+          "milestone": "90 days before: Complete keyword research and competitor analysis"
+        },
+        {
+          "date": "2026-12-04",
+          "milestone": "60 days before: Finalize metadata and visual assets"
+        },
+        {
+          "date": "2026-12-19",
+          "milestone": "45 days before: Begin beta testing program"
+        },
+        {
+          "date": "2027-01-03",
+          "milestone": "30 days before: Submit app for review (Apple typically takes 1-2 days, Google instant)"
+        },
+        {
+          "date": "2027-01-19",
+          "milestone": "14 days before: Prepare launch marketing materials"
+        },
+        {
+          "date": "2027-01-26",
+          "milestone": "7 days before: Set up analytics and monitoring"
+        },
+        {
+          "date": "2027-02-02",
+          "milestone": "Launch Day: Release app and execute marketing plan"
+        },
+        {
+          "date": "2027-02-09",
+          "milestone": "7 days after: Monitor metrics, respond to reviews, address critical issues"
+        },
+        {
+          "date": "2027-03-04",
+          "milestone": "30 days after: Analyze launch metrics, plan first update"
+        }
+      ],
+      "summary": {
+        "total_items": 65,
+        "completed_items": 0,
+        "pending_items": 65,
+        "completion_percentage": 0.0,
+        "is_ready_to_launch": false
+      }
+    },
+    "launch_timing": {
+      "current_date": "2026-12-15",
+      "optimal_launch_dates": [
+        "2026-12-22",
+        "2026-12-29",
+        "2027-01-05"
+      ],
+      "day_of_week_recommendation": {
+        "recommended_day": "Tuesday",
+        "rationale": "Business users most active mid-week"
+      },
+      "seasonal_considerations": {
+        "current_month": 12,
+        "avoid_periods": [
+          "Late December - low user engagement during holidays"
+        ],
+        "good_periods": []
+      },
+      "competitive_timing": {
+        "recommendation": "Research competitor launch schedules in your category",
+        "strategy": "Avoid launching same week as major competitor updates"
+      },
+      "final_recommendation": "Consider launching in 2026-12-29 to avoid Late December - low user engagement during holidays"
+    },
+    "seasonal_campaigns": {
+      "current_month": 12,
+      "category": "Productivity",
+      "seasonal_opportunities": [
+        {
+          "event": "Holiday Shopping Season",
+          "dates": "November-December",
+          "relevance": "low"
+        }
+      ],
+      "campaign_ideas": [
+        {
+          "event": "Holiday Shopping Season",
+          "campaign_idea": "Create themed visuals and messaging for Holiday Shopping Season",
+          "metadata_updates": "Update app description and screenshots with seasonal themes",
+          "promotion_strategy": "Consider limited-time features or discounts"
+        }
+      ],
+      "implementation_timeline": [
+        "30 days before: Plan Holiday Shopping Season campaign strategy"
+      ]
+    },
+    "compliance": {
+      "platform": "apple",
+      "is_compliant": false,
+      "errors": [
+        "App icon (1024x1024px) is required"
+      ],
+      "warnings": [
+        "Subtitle is empty - consider adding for better discoverability",
+        "Keywords field underutilized (0/100 chars) - add more keywords"
+      ],
+      "recommendations": []
+    },
+    "update_plan": {
+      "current_version": "1.0.0",
+      "update_frequency": "monthly",
+      "planned_updates": 2,
+      "feature_schedule": [
+        {
+          "version": "1.1.0",
+          "features": [
+            "Dark mode"
+          ],
+          "release_priority": "high"
+        },
+        {
+          "version": "1.2.0",
+          "features": [
+            "Recurring tasks"
+          ],
+          "release_priority": "low"
+        }
+      ],
+      "whats_new_templates": [
+        {
+          "version": "1.1.0",
+          "template": "Version 1.1.0\n\n• Dark mode\n\nWe're constantly improving your experience. Thanks for using [App Name]!\n\nHave feedback? Contact us at support@[company].com"
+        },
+        {
+          "version": "1.2.0",
+          "template": "Version 1.2.0\n\n• Recurring tasks\n\nWe're constantly improving your experience. Thanks for using [App Name]!\n\nHave feedback? Contact us at support@[company].com"
+        }
+      ],
+      "recommendations": [
+        "Monthly updates are optimal for most apps - balance features and stability",
+        "Include bug fixes in every update",
+        "Update 'What's New' section with each release",
+        "Respond to reviews mentioning fixed issues"
+      ]
+    }
+  }
+}

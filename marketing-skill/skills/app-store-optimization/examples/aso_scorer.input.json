@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "title_keyword_count": 2,
+    "title_length": 28,
+    "description_length": 3200,
+    "description_quality": 0.75,
+    "keyword_density": 2.4
+  },
+  "ratings": {
+    "average_rating": 4.2,
+    "total_ratings": 3500,
+    "recent_ratings_30d": 180
+  },
+  "keyword_performance": {
+    "top_10": 3,
+    "top_50": 12,
+    "top_100": 25,
+    "improving_keywords": 6
+  },
+  "conversion": {
+    "impression_to_install": 0.038,
+    "downloads_last_30_days": 4200,
+    "downloads_trend": "stable"
+  }
+}

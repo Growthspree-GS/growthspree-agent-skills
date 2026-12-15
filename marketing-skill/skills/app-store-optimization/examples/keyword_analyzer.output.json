@@ -1,0 +1,167 @@
+{
+  "tool": "keyword_analyzer",
+  "version": "1.0.0",
+  "warnings": [],
+  "result": {
+    "total_keywords_analyzed": 5,
+    "ranked_keywords": [
+      {
+        "keyword": "task manager",
+        "search_volume": 45000,
+        "volume_category": "high",
+        "competing_apps": 850,
+        "competition_level": "low",
+        "relevance_score": 0.95,
+        "difficulty_score": 2.5,
+        "potential_score": 74.8,
+        "recommendation": "High priority - target immediately",
+        "keyword_length": 2,
+        "is_long_tail": false
+      },
+      {
+        "keyword": "todo list",
+        "search_volume": 52000,
+        "volume_category": "high",
+        "competing_apps": 1200,
+        "competition_level": "medium",
+        "relevance_score": 0.85,
+        "difficulty_score": 3.2,
+        "potential_score": 73.9,
+        "recommendation": "High priority - target immediately",
+        "keyword_length": 2,
+        "is_long_tail": false
+      },
+      {
+        "keyword": "planner",
+        "search_volume": 60000,
+        "volume_category": "high",
+        "competing_apps": 2000,
+        "competition_level": "medium",
+        "relevance_score": 0.5,
+        "difficulty_score": 4.6,
+        "potential_score": 65.0,
+        "recommendation": "Good opportunity - include in metadata",
+        "keyword_length": 1,
+        "is_long_tail": false
+      },
+      {
+        "keyword": "team task manager",
+        "search_volume": 8500,
+        "volume_category": "medium",
+        "competing_apps": 180,
+        "competition_level": "low",
+        "relevance_score": 0.88,
+        "difficulty_score": 0.5,
+        "potential_score": 59.4,
+        "recommendation": "Good opportunity - include in metadata",
+        "keyword_length": 3,
+        "is_long_tail": true
+      },
+      {
+        "keyword": "ai task prioritization app",
+        "search_volume": 1200,
+        "volume_category": "low",
+        "competing_apps": 25,
+        "competition_level": "low",
+        "relevance_score": 0.92,
+        "difficulty_score": 0.1,
+        "potential_score": 58.0,
+        "recommendation": "Good opportunity - include in metadata",
+        "keyword_length": 4,
+        "is_long_tail": true
+      }
+    ],
+    "primary_keywords": [
+      {
+        "keyword": "task manager",
+        "search_volume": 45000,
+        "volume_category": "high",
+        "competing_apps": 850,
+        "competition_level": "low",
+        "relevance_score": 0.95,
+        "difficulty_score": 2.5,
+        "potential_score": 74.8,
+        "recommendation": "High priority - target immediately",
+        "keyword_length": 2,
+        "is_long_tail": false
+      },
+      {
+        "keyword": "todo list",
+        "search_volume": 52000,
+        "volume_category": "high",
+        "competing_apps": 1200,
+        "competition_level": "medium",
+        "relevance_score": 0.85,
+        "difficulty_score": 3.2,
+        "potential_score": 73.9,
+        "recommendation": "High priority - target immediately",
+        "keyword_length": 2,
+        "is_long_tail": false
+      }
+    ],
+    "secondary_keywords": [
+      {
+        "keyword": "team task manager",
+        "search_volume": 8500,
+        "volume_category": "medium",
+        "competing_apps": 180,
+        "competition_level": "low",
+        "relevance_score": 0.88,
+        "difficulty_score": 0.5,
+        "potential_score": 59.4,
+        "recommendation": "Good opportunity - include in metadata",
+        "keyword_length": 3,
+        "is_long_tail": true
+      },
+      {
+        "keyword": "ai task prioritization app",
+        "search_volume": 1200,
+        "volume_category": "low",
+        "competing_apps": 25,
+        "competition_level": "low",
+        "relevance_score": 0.92,
+        "difficulty_score": 0.1,
+        "potential_score": 58.0,
+        "recommendation": "Good opportunity - include in metadata",
+        "keyword_length": 4,
+        "is_long_tail": true
+      }
+    ],
+    "long_tail_keywords": [
+      {
+        "keyword": "team task manager",
+        "search_volume": 8500,
+        "volume_category": "medium",
+        "competing_apps": 180,
+        "competition_level": "low",
+        "relevance_score": 0.88,
+        "difficulty_score": 0.5,
+        "potential_score": 59.4,
+        "recommendation": "Good opportunity - include in metadata",
+        "keyword_length": 3,
+        "is_long_tail": true
+      },
+      {
+        "keyword": "ai task prioritization app",
+        "search_volume": 1200,
+        "volume_category": "low",
+        "competing_apps": 25,
+        "competition_level": "low",
+        "relevance_score": 0.92,
+        "difficulty_score": 0.1,
+        "potential_score": 58.0,
+        "recommendation": "Good opportunity - include in metadata",
+        "keyword_length": 4,
+        "is_long_tail": true
+      }
+    ],
+    "summary": "Identified 2 high-priority primary keywords. Top recommendation: 'task manager' (potential score: 74.8). Found 2 secondary keywords for description and metadata. Discovered 2 long-tail opportunities with lower competition.",
+    "keyword_density": {
+      "task manager": 3.57,
+      "todo list": 3.57,
+      "team task manager": 0.0,
+      "ai task prioritization app": 0.0,
+      "planner": 0.0
+    }
+  }
+}

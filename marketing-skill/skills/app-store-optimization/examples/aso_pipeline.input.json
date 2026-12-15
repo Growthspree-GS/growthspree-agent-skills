@@ -1,0 +1,37 @@
+{
+  "period": "2026-11",
+  "currency": "USD",
+  "funnel": {
+    "impressions": 180000,
+    "product_page_views": 24000,
+    "installs": 3100,
+    "signups": 1450,
+    "activated": 620,
+    "pqls": 140,
+    "sqls": 46,
+    "opportunities": 19,
+    "closed_won": 5
+  },
+  "previous": {
+    "impressions": 150000,
+    "product_page_views": 20500,
+    "installs": 2650,
+    "signups": 1300,
+    "activated": 560,
+    "pqls": 130,
+    "sqls": 47,
+    "opportunities": 18,
+    "closed_won": 5
+  },
+  "spend": 12000,
+  "average_deal_value": 18000,
+  "closed_won_revenue": 92000,
+  "value_ladder": {
+    "signups": 1,
+    "activated": 4,
+    "pqls": 25,
+    "sqls": 100,
+    "opportunities": 300
+  },
+  "signup_unit_value": 20
+}

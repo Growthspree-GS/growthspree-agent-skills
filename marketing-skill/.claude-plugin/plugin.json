@@ -1,0 +1,13 @@
+{
+  "name": "growthspree-marketing-skills",
+  "description": "GrowthSpree marketing skills. Includes app-store-optimization: App Store and Google Play keyword research, metadata, competitor analysis, A/B tests, reviews, launches, localisation and store-funnel-to-pipeline measurement.",
+  "version": "1.0.0",
+  "author": {
+    "name": "GrowthSpree",
+    "url": "https://www.growthspreeofficial.com"
+  },
+  "homepage": "https://github.com/Growthspree-GS/growthspree-agent-skills/tree/main/marketing-skill",
+  "repository": "https://github.com/Growthspree-GS/growthspree-agent-skills",
+  "license": "MIT",
+  "skills": ["./skills"]
+}

@@ -1,0 +1,35 @@
+{
+  "keywords": [
+    {
+      "keyword": "task manager",
+      "search_volume": 45000,
+      "competing_apps": 850,
+      "relevance_score": 0.95
+    },
+    {
+      "keyword": "todo list",
+      "search_volume": 52000,
+      "competing_apps": 1200,
+      "relevance_score": 0.85
+    },
+    {
+      "keyword": "team task manager",
+      "search_volume": 8500,
+      "competing_apps": 180,
+      "relevance_score": 0.88
+    },
+    {
+      "keyword": "ai task prioritization app",
+      "search_volume": 1200,
+      "competing_apps": 25,
+      "relevance_score": 0.92
+    },
+    {
+      "keyword": "planner",
+      "search_volume": 60000,
+      "competing_apps": 2000,
+      "relevance_score": 0.5
+    }
+  ],
+  "text": "TaskFlow Pro is the AI task manager for busy teams. Turn every todo list into a prioritised plan, share it with your team and never miss a deadline."
+}

@@ -1,0 +1,45 @@
+{
+  "app_name": "TaskFlow",
+  "reviews": [
+    {
+      "id": "r1",
+      "rating": 5,
+      "date": "2026-11-02",
+      "text": "Love it! The AI prioritization is amazing and so easy to use."
+    },
+    {
+      "id": "r2",
+      "rating": 1,
+      "date": "2026-11-04",
+      "text": "Keeps crashing when I sync with my calendar. Useless until fixed."
+    },
+    {
+      "id": "r3",
+      "rating": 3,
+      "date": "2026-11-06",
+      "text": "Good app but please add a dark mode and Apple Watch support."
+    },
+    {
+      "id": "r4",
+      "rating": 2,
+      "date": "2026-11-09",
+      "text": "Sync is slow and the app freezes on login. Too expensive for what it does."
+    },
+    {
+      "id": "r5",
+      "rating": 4,
+      "date": "2026-11-12",
+      "text": "Great for my team. Would be nice to have recurring tasks."
+    },
+    {
+      "id": "r6",
+      "rating": 5,
+      "date": "2026-11-15",
+      "text": "Best task manager I have tried, excellent support team."
+    }
+  ],
+  "response_templates_for": [
+    "crash",
+    "feature_request"
+  ]
+}

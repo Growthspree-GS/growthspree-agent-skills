@@ -1,0 +1,287 @@
+{
+  "tool": "competitor_analyzer",
+  "version": "1.0.0",
+  "warnings": [
+    "only 3 competitors supplied; the workflow recommends 10+"
+  ],
+  "result": {
+    "comparison": {
+      "category": "Productivity",
+      "platform": "apple",
+      "competitors_analyzed": 3,
+      "ranked_competitors": [
+        {
+          "app_name": "Todoist",
+          "title_analysis": {
+            "title": "Todoist: To-Do List & Planner",
+            "length": 29,
+            "has_brand": true,
+            "has_keywords": true,
+            "components": [
+              "Todoist",
+              "To",
+              "Do List & Planner"
+            ],
+            "word_count": 5,
+            "strategy": "brand_plus_keywords"
+          },
+          "description_analysis": {
+            "text": "Organize work and life with the to-do list and task manager trusted by millions.\n• Add tasks in seconds\n• Recurring due dates\n• Shared projects for teams",
+            "length": 153,
+            "word_count": 28,
+            "structure": {
+              "has_bullet_points": true,
+              "has_sections": false,
+              "has_call_to_action": false
+            },
+            "features_mentioned": [
+              "Add tasks in seconds",
+              "Recurring due dates",
+              "Shared projects for teams"
+            ],
+            "readability": "needs_improvement"
+          },
+          "keyword_strategy": {
+            "primary_keywords": [
+              "todoist:",
+              "to-do",
+              "list",
+              "planner"
+            ],
+            "description_keywords": [],
+            "explicit_keywords": [
+              "todo",
+              "task",
+              "planner",
+              "reminder",
+              "checklist"
+            ],
+            "total_unique_keywords": 8,
+            "keyword_focus": "broad_focus"
+          },
+          "rating_metrics": {
+            "rating": 4.8,
+            "ratings_count": 250000,
+            "rating_quality": "excellent"
+          },
+          "competitive_strength": 70.7,
+          "key_differentiators": []
+        },
+        {
+          "app_name": "Microsoft To Do",
+          "title_analysis": {
+            "title": "Microsoft To Do",
+            "length": 15,
+            "has_brand": true,
+            "has_keywords": false,
+            "components": [
+              "Microsoft To Do"
+            ],
+            "word_count": 3,
+            "strategy": "brand_only"
+          },
+          "description_analysis": {
+            "text": "Manage your tasks and lists with My Day, a personalized daily planner.",
+            "length": 70,
+            "word_count": 12,
+            "structure": {
+              "has_bullet_points": false,
+              "has_sections": false,
+              "has_call_to_action": false
+            },
+            "features_mentioned": [],
+            "readability": "needs_improvement"
+          },
+          "keyword_strategy": {
+            "primary_keywords": [
+              "microsoft"
+            ],
+            "description_keywords": [],
+            "explicit_keywords": [],
+            "total_unique_keywords": 1,
+            "keyword_focus": "broad_focus"
+          },
+          "rating_metrics": {
+            "rating": 4.7,
+            "ratings_count": 90000,
+            "rating_quality": "excellent"
+          },
+          "competitive_strength": 68.6,
+          "key_differentiators": []
+        },
+        {
+          "app_name": "Any.do",
+          "title_analysis": {
+            "title": "Any.do - To do list & Planner",
+            "length": 29,
+            "has_brand": true,
+            "has_keywords": true,
+            "components": [
+              "Any.do",
+              "To do list & Planner"
+            ],
+            "word_count": 7,
+            "strategy": "brand_plus_keywords"
+          },
+          "description_analysis": {
+            "text": "Any.do is a to do list, planner and calendar app that keeps your tasks organized.\n• Daily planner\n• Reminders\n• Grocery list",
+            "length": 124,
+            "word_count": 23,
+            "structure": {
+              "has_bullet_points": true,
+              "has_sections": false,
+              "has_call_to_action": false
+            },
+            "features_mentioned": [
+              "Daily planner",
+              "Reminders",
+              "Grocery list"
+            ],
+            "readability": "needs_improvement"
+          },
+          "keyword_strategy": {
+            "primary_keywords": [
+              "any.do",
+              "list",
+              "planner"
+            ],
+            "description_keywords": [],
+            "explicit_keywords": [
+              "todo",
+              "planner",
+              "calendar",
+              "reminder"
+            ],
+            "total_unique_keywords": 6,
+            "keyword_focus": "broad_focus"
+          },
+          "rating_metrics": {
+            "rating": 4.5,
+            "ratings_count": 120000,
+            "rating_quality": "excellent"
+          },
+          "competitive_strength": 67.9,
+          "key_differentiators": []
+        }
+      ],
+      "common_keywords": [
+        "list",
+        "planner"
+      ],
+      "keyword_gaps": [
+        {
+          "keyword": "list",
+          "used_by": [
+            "Todoist",
+            "Any.do"
+          ],
+          "usage_percentage": 66.7
+        },
+        {
+          "keyword": "planner",
+          "used_by": [
+            "Todoist",
+            "Any.do"
+          ],
+          "usage_percentage": 66.7
+        }
+      ],
+      "rating_analysis": {
+        "average_rating": 4.67,
+        "highest_rating": 4.8,
+        "lowest_rating": 4.5,
+        "average_ratings_count": 153333,
+        "total_ratings_in_category": 460000
+      },
+      "best_practices": [
+        "Title Strategy: Include primary keyword in title (e.g., 'Todoist: To-Do List & Planner')",
+        "Description: Use bullet points to highlight key features",
+        "Ratings: Maintain high rating quality (4.8★) with significant volume (250000 ratings)"
+      ],
+      "opportunities": [
+        "Competitors have relatively short descriptions - opportunity to provide more comprehensive information"
+      ]
+    },
+    "gaps": {
+      "your_app": {
+        "app_name": "TaskFlow",
+        "title_analysis": {
+          "title": "TaskFlow - Task Manager",
+          "length": 23,
+          "has_brand": true,
+          "has_keywords": true,
+          "components": [
+            "TaskFlow",
+            "Task Manager"
+          ],
+          "word_count": 4,
+          "strategy": "brand_plus_keywords"
+        },
+        "description_analysis": {
+          "text": "AI task manager that prioritises your team's work automatically.",
+          "length": 64,
+          "word_count": 9,
+          "structure": {
+            "has_bullet_points": false,
+            "has_sections": false,
+            "has_call_to_action": false
+          },
+          "features_mentioned": [],
+          "readability": "needs_improvement"
+        },
+        "keyword_strategy": {
+          "primary_keywords": [
+            "taskflow",
+            "task",
+            "manager"
+          ],
+          "description_keywords": [],
+          "explicit_keywords": [
+            "task",
+            "ai",
+            "team",
+            "priority"
+          ],
+          "total_unique_keywords": 6,
+          "keyword_focus": "broad_focus"
+        },
+        "rating_metrics": {
+          "rating": 4.3,
+          "ratings_count": 1200,
+          "rating_quality": "good"
+        },
+        "competitive_strength": 39.0,
+        "key_differentiators": []
+      },
+      "keyword_gaps": {
+        "missing_keywords": [
+          "list",
+          "planner"
+        ],
+        "recommendations": [
+          "Consider adding these competitor keywords: list, planner",
+          "Test keyword variations in subtitle/promotional text first",
+          "Monitor competitor keyword changes monthly"
+        ]
+      },
+      "rating_gap": {
+        "your_rating": 4.3,
+        "average_competitor_rating": 4.67,
+        "gap": 0.37,
+        "action_items": [
+          "Focus on incremental improvements to close rating gap",
+          "Optimize timing of rating requests"
+        ]
+      },
+      "content_gap": {
+        "your_description_length": 64,
+        "average_competitor_length": 115,
+        "gap": 51,
+        "recommendations": [
+          "Description length is competitive"
+        ]
+      },
+      "competitive_positioning": "Weak Position: Bottom quartile, major ASO overhaul needed"
+    }
+  }
+}

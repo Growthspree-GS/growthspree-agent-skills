@@ -1,0 +1,173 @@
+{
+  "tool": "metadata_optimizer",
+  "version": "1.0.0",
+  "warnings": [],
+  "result": {
+    "platform": "apple",
+    "optimization": {
+      "platform": "apple",
+      "title": {
+        "platform": "apple",
+        "max_length": 30,
+        "options": [
+          {
+            "title": "TaskFlow",
+            "length": 8,
+            "remaining_chars": 22,
+            "keywords_included": [],
+            "strategy": "brand_only",
+            "pros": [
+              "Maximum brand recognition",
+              "Clean and simple"
+            ],
+            "cons": [
+              "No keyword targeting",
+              "Lower discoverability"
+            ]
+          },
+          {
+            "title": "TaskFlow - task manager",
+            "length": 23,
+            "remaining_chars": 7,
+            "keywords_included": [
+              "task manager"
+            ],
+            "strategy": "brand_plus_primary",
+            "pros": [
+              "Targets main keyword",
+              "Maintains brand identity"
+            ],
+            "cons": [
+              "Limited keyword coverage"
+            ]
+          },
+          {
+            "title": "TaskFlow - task manager",
+            "length": 23,
+            "remaining_chars": 7,
+            "keywords_included": [
+              "task manager",
+              "todo list"
+            ],
+            "strategy": "brand_plus_multiple",
+            "pros": [
+              "Multiple keyword targets",
+              "Better discoverability"
+            ],
+            "cons": [
+              "May feel cluttered",
+              "Less brand focus"
+            ]
+          }
+        ],
+        "recommendation": "Recommended: 'TaskFlow - task manager' (Balance of brand and SEO)"
+      },
+      "description": {
+        "full_description": "AI automatically prioritises your tasks by deadline and impact Task Manager that helps you achieve more.\n\nKEY FEATURES:\n• AI task prioritization with task manager\n• Team collaboration with todo list\n• Calendar sync with planner\n\nPERFECT FOR:\nbusy professionals and teams\n\nWHY USERS LOVE US:\nJoin thousands of satisfied users who have transformed their workflow.\n\nDownload now and start experiencing the difference!",
+        "length": 414,
+        "remaining_chars": 3586,
+        "keyword_analysis": {
+          "total_words": 63,
+          "keyword_densities": {
+            "task manager": {
+              "occurrences": 2,
+              "density_percentage": 3.17,
+              "status": "too_high"
+            },
+            "todo list": {
+              "occurrences": 1,
+              "density_percentage": 1.59,
+              "status": "optimal"
+            },
+            "planner": {
+              "occurrences": 1,
+              "density_percentage": 1.59,
+              "status": "optimal"
+            },
+            "team tasks": {
+              "occurrences": 0,
+              "density_percentage": 0.0,
+              "status": "too_low"
+            }
+          },
+          "overall_keyword_density": 6.35,
+          "assessment": "High: Approaching keyword stuffing - reduce keyword usage",
+          "recommendations": [
+            "Reduce usage of 'task manager' - appears 2 times (keyword stuffing risk)",
+            "Increase usage of 'team tasks' - currently only 0 times"
+          ]
+        },
+        "structure": {
+          "has_hook": true,
+          "has_features": true,
+          "has_benefits": true,
+          "has_cta": true
+        }
+      },
+      "keyword_field": {
+        "keyword_field": "task,manager,todo,list,planner,team",
+        "length": 35,
+        "remaining_chars": 65,
+        "keywords_included": [
+          "task",
+          "manager",
+          "todo",
+          "list",
+          "planner",
+          "team"
+        ],
+        "keywords_count": 6,
+        "keywords_excluded": [
+          "task manager",
+          "todo list",
+          "team tasks"
+        ],
+        "description_coverage": {
+          "task manager": 0,
+          "todo list": 0,
+          "planner": 0,
+          "team tasks": 0
+        },
+        "optimization_tips": [
+          "Keywords in title are auto-indexed - no need to repeat",
+          "Use singular forms only (Apple indexes plurals automatically)",
+          "No spaces between commas to maximize character usage",
+          "Update keyword field with each app update to test variations"
+        ]
+      }
+    },
+    "validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": [
+        "'keywords' under-utilizes space: 23 chars remaining"
+      ],
+      "field_status": {
+        "title": {
+          "value": "TaskFlow - Task Manager & Todo",
+          "length": 30,
+          "limit": 30,
+          "remaining": 0,
+          "is_valid": true,
+          "usage_percentage": 100.0
+        },
+        "subtitle": {
+          "value": "AI Planner for Busy Teams",
+          "length": 25,
+          "limit": 30,
+          "remaining": 5,
+          "is_valid": true,
+          "usage_percentage": 83.3
+        },
+        "keywords": {
+          "value": "todo,task,planner,checklist,reminder,organize,schedule,deadline,team,priority",
+          "length": 77,
+          "limit": 100,
+          "remaining": 23,
+          "is_valid": true,
+          "usage_percentage": 77.0
+        }
+      }
+    }
+  }
+}

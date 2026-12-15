@@ -1,0 +1,25 @@
+{
+  "platform": "apple",
+  "app_info": {
+    "name": "TaskFlow",
+    "category": "Productivity",
+    "target_audience": "busy professionals and teams",
+    "key_features": [
+      "AI task prioritization",
+      "Team collaboration",
+      "Calendar sync"
+    ],
+    "unique_value": "AI automatically prioritises your tasks by deadline and impact"
+  },
+  "target_keywords": [
+    "task manager",
+    "todo list",
+    "planner",
+    "team tasks"
+  ],
+  "metadata": {
+    "title": "TaskFlow - Task Manager & Todo",
+    "subtitle": "AI Planner for Busy Teams",
+    "keywords": "todo,task,planner,checklist,reminder,organize,schedule,deadline,team,priority"
+  }
+}

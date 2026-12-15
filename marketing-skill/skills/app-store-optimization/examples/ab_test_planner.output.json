@@ -1,0 +1,73 @@
+{
+  "tool": "ab_test_planner",
+  "version": "1.0.0",
+  "warnings": [],
+  "result": {
+    "test_design": {
+      "test_type": "icon",
+      "hypothesis": "If we switch to a bolder, high-contrast icon, install conversion will rise by 10% because it stands out in search results.",
+      "variants": {
+        "a": {
+          "name": "Control",
+          "details": {
+            "name": "Current icon",
+            "description": "Muted blue checkmark"
+          },
+          "traffic_split": 0.5
+        },
+        "b": {
+          "name": "Variation",
+          "details": {
+            "name": "Bold icon",
+            "description": "High-contrast orange checkmark"
+          },
+          "traffic_split": 0.5
+        }
+      },
+      "success_metric": "conversion_rate",
+      "secondary_metrics": [
+        "tap_through_rate",
+        "impression_count",
+        "brand_recall"
+      ],
+      "minimum_effect_size": 0.1,
+      "recommended_confidence": "standard",
+      "best_practices": [
+        "Test only one element at a time (color vs. style vs. symbolism)",
+        "Ensure icon is recognizable at small sizes (60x60px)",
+        "Consider cultural context for global audience",
+        "Test against top competitor icons"
+      ]
+    },
+    "sample_size_requirements": {
+      "sample_size_per_variant": 31200,
+      "total_sample_size": 62400,
+      "baseline_conversion": 0.05,
+      "expected_conversion_improvement": 0.1,
+      "expected_conversion_b": 0.05500000000000001,
+      "confidence_level": "high",
+      "statistical_power": 0.8,
+      "duration_estimates": {
+        "low": {
+          "daily_page_views": 100,
+          "estimated_days": 624,
+          "estimated_weeks": 89.1
+        },
+        "medium": {
+          "daily_page_views": 1000,
+          "estimated_days": 63,
+          "estimated_weeks": 9.0
+        },
+        "high": {
+          "daily_page_views": 10000,
+          "estimated_days": 7,
+          "estimated_weeks": 1.0
+        }
+      },
+      "recommendations": [
+        "Long test duration - consider higher minimum detectable effect or focus on high-impact changes",
+        "Insufficient traffic for reliable testing - consider user acquisition or broader targeting"
+      ]
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "tool": "review_analyzer",
+  "version": "1.0.0",
+  "warnings": [
+    "only 6 reviews; themes and sentiment are indicative, not reliable"
+  ],
+  "result": {
+    "sentiment_analysis": {
+      "total_reviews_analyzed": 6,
+      "average_rating": 3.33,
+      "sentiment_distribution": {
+        "positive": 50.0,
+        "neutral": 16.7,
+        "negative": 33.3
+      },
+      "sentiment_counts": {
+        "positive": 3,
+        "neutral": 1,
+        "negative": 2
+      },
+      "sentiment_trend": "concerning",
+      "detailed_sentiments": [
+        {
+          "review_id": "r1",
+          "rating": 5,
+          "sentiment_score": 0.6799999999999999,
+          "sentiment": "positive",
+          "text_preview": "love it! the ai prioritization is amazing and so easy to use."
+        },
+        {
+          "review_id": "r2",
+          "rating": 1,
+          "sentiment_score": -0.6799999999999999,
+          "sentiment": "negative",
+          "text_preview": "keeps crashing when i sync with my calendar. useless until fixed."
+        },
+        {
+          "review_id": "r3",
+          "rating": 3,
+          "sentiment_score": 0.0,
+          "sentiment": "neutral",
+          "text_preview": "good app but please add a dark mode and apple watch support."
+        },
+        {
+          "review_id": "r4",
+          "rating": 2,
+          "sentiment_score": -0.33999999999999997,
+          "sentiment": "negative",
+          "text_preview": "sync is slow and the app freezes on login. too expensive for what it does."
+        },
+        {
+          "review_id": "r5",
+          "rating": 4,
+          "sentiment_score": 0.33999999999999997,
+          "sentiment": "positive",
+          "text_preview": "great for my team. would be nice to have recurring tasks."
+        },
+        {
+          "review_id": "r6",
+          "rating": 5,
+          "sentiment_score": 0.6799999999999999,
+          "sentiment": "positive",
+          "text_preview": "best task manager i have tried, excellent support team."
+        }
+      ]
+    },
+    "common_themes": {
+      "common_words": [],
+      "common_phrases": [],
+      "identified_themes": {},
+      "insights": []
+    },
+    "issues_identified": {
+      "total_issues_found": 2,
+      "issue_frequency": {
+        "crash": 1,
+        "freezes": 1,
+        "slow": 1
+      },
+      "categorized_issues": {
+        "crashes": [
+          {
+            "review_id": "r2",
+            "rating": 1,
+            "date": "2026-11-04",
+            "issue_keywords": [
+              "crash"
+            ],
+            "text": "keeps crashing when i sync with my calendar. useless until fixed."
+          },
+          {
+            "review_id": "r4",
+            "rating": 2,
+            "date": "2026-11-09",
+            "issue_keywords": [
+              "freezes",
+              "slow"
+            ],
+            "text": "sync is slow and the app freezes on login. too expensive for what it does."
+          }
+        ]
+      },
+      "severity_scores": {
+        "crashes": {
+          "count": 2,
+          "percentage": 33.33,
+          "average_rating": 1.5,
+          "severity_score": 100,
+          "priority": "critical"
+        }
+      },
+      "top_issues": [
+        {
+          "category": "crashes",
+          "count": 2,
+          "percentage": 33.33,
+          "average_rating": 1.5,
+          "severity_score": 100,
+          "priority": "critical"
+        }
+      ],
+      "recommendations": [
+        "URGENT: Address crashes issues immediately - affecting 33.33% of reviews"
+      ]
+    },
+    "feature_requests": {
+      "total_feature_requests": 2,
+      "clustered_requests": [
+        {
+          "feature_theme": "please apple",
+          "request_count": 1,
+          "examples": [
+            {
+              "review_id": "r3",
+              "rating": 3,
+              "date": "2026-11-06",
+              "request_text": "good app but please add a dark mode and apple watch support",
+              "full_review": "good app but please add a dark mode and apple watch support."
+            }
+          ]
+        },
+        {
+          "feature_theme": "would recurring",
+          "request_count": 1,
+          "examples": [
+            {
+              "review_id": "r5",
+              "rating": 4,
+              "date": "2026-11-12",
+              "request_text": "would be nice to have recurring tasks",
+              "full_review": "great for my team. would be nice to have recurring tasks."
+            }
+          ]
+        }
+      ],
+      "prioritized_requests": [
+        {
+          "feature_theme": "please apple",
+          "request_count": 1,
+          "examples": [
+            {
+              "review_id": "r3",
+              "rating": 3,
+              "date": "2026-11-06",
+              "request_text": "good app but please add a dark mode and apple watch support",
+              "full_review": "good app but please add a dark mode and apple watch support."
+            }
+          ]
+        },
+        {
+          "feature_theme": "would recurring",
+          "request_count": 1,
+          "examples": [
+            {
+              "review_id": "r5",
+              "rating": 4,
+              "date": "2026-11-12",
+              "request_text": "would be nice to have recurring tasks",
+              "full_review": "great for my team. would be nice to have recurring tasks."
+            }
+          ]
+        }
+      ],
+      "implementation_recommendations": [
+        "Most requested feature: please apple (1 mentions) - consider for next major release",
+        "Also consider: would recurring"
+      ]
+    },
+    "response_templates": {
+      "crash": [
+        {
+          "scenario": "App crash reported",
+          "template": "Thank you for bringing this to our attention. We're sorry you experienced a crash. Our team is investigating this issue. Could you please share more details about when this occurred (device model, iOS/Android version) by contacting support@[company].com? We're committed to fixing this quickly."
+        },
+        {
+          "scenario": "Crash already fixed",
+          "template": "Thank you for your feedback. We've identified and fixed this crash issue in version [X.X]. Please update to the latest version. If the problem persists, please reach out to support@[company].com and we'll help you directly."
+        }
+      ],
+      "feature_request": [
+        {
+          "scenario": "Feature request received",
+          "template": "Thank you for this suggestion! We're always looking to improve [app_name]. We've added your request to our roadmap and will consider it for a future update. Follow us @[social] for updates on new features."
+        },
+        {
+          "scenario": "Feature already planned",
+          "template": "Great news! This feature is already on our roadmap and we're working on it. Stay tuned for updates in the coming months. Thanks for your feedback!"
+        }
+      ]
+    }
+  }
+}

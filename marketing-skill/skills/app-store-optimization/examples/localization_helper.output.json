@@ -1,0 +1,124 @@
+{
+  "tool": "localization_helper",
+  "version": "1.0.0",
+  "warnings": [
+    "ROI assumes $2 revenue per download (fixed in the model) and built-in market revenue-share estimates; treat payback and ROI as directional"
+  ],
+  "result": {
+    "target_markets": {
+      "recommended_markets": [
+        {
+          "language": "zh-CN",
+          "market": "China",
+          "revenue_share": 0.2,
+          "tier": "tier_1",
+          "estimated_translation_cost": {
+            "cost_per_word": 0.18,
+            "total_words": 380,
+            "estimated_cost": 68.4
+          }
+        },
+        {
+          "language": "ja-JP",
+          "market": "Japan",
+          "revenue_share": 0.1,
+          "tier": "tier_1",
+          "estimated_translation_cost": {
+            "cost_per_word": 0.18,
+            "total_words": 380,
+            "estimated_cost": 68.4
+          }
+        },
+        {
+          "language": "de-DE",
+          "market": "Germany",
+          "revenue_share": 0.08,
+          "tier": "tier_1",
+          "estimated_translation_cost": {
+            "cost_per_word": 0.12,
+            "total_words": 380,
+            "estimated_cost": 45.6
+          }
+        },
+        {
+          "language": "en-GB",
+          "market": "United Kingdom",
+          "revenue_share": 0.06,
+          "tier": "tier_1",
+          "estimated_translation_cost": {
+            "cost_per_word": 0.12,
+            "total_words": 380,
+            "estimated_cost": 45.6
+          }
+        },
+        {
+          "language": "fr-FR",
+          "market": "France",
+          "revenue_share": 0.05,
+          "tier": "tier_2",
+          "estimated_translation_cost": {
+            "cost_per_word": 0.12,
+            "total_words": 380,
+            "estimated_cost": 45.6
+          }
+        }
+      ],
+      "total_markets": 5,
+      "estimated_total_revenue_lift": "49.0%",
+      "estimated_cost": "$273.60",
+      "implementation_priority": [
+        {
+          "phase": "Phase 1 (First 30 days)",
+          "markets": "China, Japan, Germany",
+          "rationale": "Highest revenue potential markets"
+        },
+        {
+          "phase": "Phase 2 (Days 31-60)",
+          "markets": "United Kingdom, France",
+          "rationale": "Strong revenue markets with good ROI"
+        }
+      ]
+    },
+    "roi_analysis": {
+      "markets_analyzed": 5,
+      "market_breakdown": [
+        {
+          "market": "China",
+          "current_monthly_downloads": 2000,
+          "expected_increase": 300,
+          "revenue_potential": 0.2
+        },
+        {
+          "market": "Japan",
+          "current_monthly_downloads": 1000,
+          "expected_increase": 150,
+          "revenue_potential": 0.1
+        },
+        {
+          "market": "Germany",
+          "current_monthly_downloads": 800,
+          "expected_increase": 120,
+          "revenue_potential": 0.08
+        },
+        {
+          "market": "United Kingdom",
+          "current_monthly_downloads": 600,
+          "expected_increase": 90,
+          "revenue_potential": 0.06
+        },
+        {
+          "market": "France",
+          "current_monthly_downloads": 500,
+          "expected_increase": 75,
+          "revenue_potential": 0.05
+        }
+      ],
+      "total_expected_monthly_lift": 735,
+      "expected_monthly_revenue_increase": "$1,470.00",
+      "localization_cost": "$273.60",
+      "payback_period_months": 0.2,
+      "annual_roi": "6347.4%",
+      "recommendation": "Excellent ROI - proceed immediately"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "tool": "aso_scorer",
+  "version": "1.0.0",
+  "warnings": [],
+  "result": {
+    "overall_score": 79.6,
+    "health_status": "Good - Competitive ASO with room for improvement",
+    "score_breakdown": {
+      "metadata_quality": {
+        "score": 97.5,
+        "weight": 25,
+        "weighted_contribution": 24.4
+      },
+      "ratings_reviews": {
+        "score": 89.4,
+        "weight": 25,
+        "weighted_contribution": 22.4
+      },
+      "keyword_performance": {
+        "score": 68.5,
+        "weight": 25,
+        "weighted_contribution": 17.1
+      },
+      "conversion_metrics": {
+        "score": 62.9,
+        "weight": 25,
+        "weighted_contribution": 15.7
+      }
+    },
+    "recommendations": [
+      {
+        "category": "keyword_performance",
+        "priority": "medium",
+        "action": "Expand keyword coverage",
+        "details": "Target additional related keywords, test seasonal keywords, localize for new markets",
+        "expected_impact": "Broader reach and more discovery opportunities"
+      },
+      {
+        "category": "conversion_metrics",
+        "priority": "medium",
+        "action": "Test visual asset variations",
+        "details": "A/B test different icon designs and screenshot sequences",
+        "expected_impact": "Incremental conversion improvements"
+      }
+    ],
+    "priority_actions": [
+      {
+        "category": "keyword_performance",
+        "priority": "medium",
+        "action": "Expand keyword coverage",
+        "details": "Target additional related keywords, test seasonal keywords, localize for new markets",
+        "expected_impact": "Broader reach and more discovery opportunities"
+      },
+      {
+        "category": "conversion_metrics",
+        "priority": "medium",
+        "action": "Test visual asset variations",
+        "details": "A/B test different icon designs and screenshot sequences",
+        "expected_impact": "Incremental conversion improvements"
+      }
+    ],
+    "strengths": [
+      "Metadata Quality: 97.5/100",
+      "Ratings Reviews: 89.4/100"
+    ],
+    "weaknesses": [
+      "All areas performing adequately"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "category": "Productivity",
+  "platform": "apple",
+  "competitors": [
+    {
+      "app_name": "Todoist",
+      "title": "Todoist: To-Do List & Planner",
+      "description": "Organize work and life with the to-do list and task manager trusted by millions.\n• Add tasks in seconds\n• Recurring due dates\n• Shared projects for teams",
+      "rating": 4.8,
+      "ratings_count": 250000,
+      "keywords": "todo,task,planner,reminder,checklist"
+    },
+    {
+      "app_name": "Any.do",
+      "title": "Any.do - To do list & Planner",
+      "description": "Any.do is a to do list, planner and calendar app that keeps your tasks organized.\n• Daily planner\n• Reminders\n• Grocery list",
+      "rating": 4.5,
+      "ratings_count": 120000,
+      "keywords": [
+        "todo",
+        "planner",
+        "calendar",
+        "reminder"
+      ]
+    },
+    {
+      "app_name": "Microsoft To Do",
+      "title": "Microsoft To Do",
+      "description": "Manage your tasks and lists with My Day, a personalized daily planner.",
+      "rating": 4.7,
+      "ratings_count": 90000
+    }
+  ],
+  "your_app": {
+    "app_name": "TaskFlow",
+    "title": "TaskFlow - Task Manager",
+    "description": "AI task manager that prioritises your team's work automatically.",
+    "rating": 4.3,
+    "ratings_count": 1200,
+    "keywords": "task,ai,team,priority"
+  }
+}

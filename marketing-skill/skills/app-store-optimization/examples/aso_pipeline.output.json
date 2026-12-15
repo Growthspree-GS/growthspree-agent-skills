@@ -1,0 +1,138 @@
+{
+  "tool": "aso_pipeline",
+  "version": "1.0.0",
+  "warnings": [],
+  "result": {
+    "period": "2026-11",
+    "currency": "USD",
+    "stages": [
+      {
+        "stage": "impressions",
+        "label": "Store impressions",
+        "count": 180000,
+        "conversion_from_previous": null,
+        "conversion_from_top": 1.0,
+        "cost_per": 0.07
+      },
+      {
+        "stage": "product_page_views",
+        "label": "Product page views",
+        "count": 24000,
+        "conversion_from_previous": 0.1333,
+        "conversion_from_top": 0.1333,
+        "previous_stage": "impressions",
+        "cost_per": 0.5
+      },
+      {
+        "stage": "installs",
+        "label": "Installs / first opens",
+        "count": 3100,
+        "conversion_from_previous": 0.1292,
+        "conversion_from_top": 0.0172,
+        "previous_stage": "product_page_views",
+        "cost_per": 3.87
+      },
+      {
+        "stage": "signups",
+        "label": "Sign-ups / accounts created",
+        "count": 1450,
+        "conversion_from_previous": 0.4677,
+        "conversion_from_top": 0.0081,
+        "previous_stage": "installs",
+        "cost_per": 8.28
+      },
+      {
+        "stage": "activated",
+        "label": "Activated accounts",
+        "count": 620,
+        "conversion_from_previous": 0.4276,
+        "conversion_from_top": 0.0034,
+        "previous_stage": "signups",
+        "cost_per": 19.35
+      },
+      {
+        "stage": "pqls",
+        "label": "Product-qualified leads",
+        "count": 140,
+        "conversion_from_previous": 0.2258,
+        "conversion_from_top": 0.0008,
+        "previous_stage": "activated",
+        "cost_per": 85.71
+      },
+      {
+        "stage": "sqls",
+        "label": "Sales-qualified leads",
+        "count": 46,
+        "conversion_from_previous": 0.3286,
+        "conversion_from_top": 0.0003,
+        "previous_stage": "pqls",
+        "cost_per": 260.87
+      },
+      {
+        "stage": "opportunities",
+        "label": "Sales-accepted opportunities",
+        "count": 19,
+        "conversion_from_previous": 0.413,
+        "conversion_from_top": 0.0001,
+        "previous_stage": "sqls",
+        "cost_per": 631.58
+      },
+      {
+        "stage": "closed_won",
+        "label": "Closed-won deals",
+        "count": 5,
+        "conversion_from_previous": 0.2632,
+        "conversion_from_top": 0.0,
+        "previous_stage": "opportunities",
+        "cost_per": 2400.0
+      }
+    ],
+    "pipeline": {
+      "sqls": 46,
+      "opportunities": 19,
+      "closed_won": 5,
+      "pipeline_value": 342000,
+      "closed_won_revenue": 92000,
+      "win_rate": 0.2632,
+      "install_to_sql": 0.0148
+    },
+    "efficiency": {
+      "cost_per_installs": 3.87,
+      "cost_per_signups": 8.28,
+      "cost_per_sqls": 260.87,
+      "cost_per_opportunities": 631.58,
+      "cost_per_closed_won": 2400.0,
+      "pipeline_to_spend": 28.5,
+      "revenue_to_spend": 7.67
+    },
+    "value_ladder": {
+      "weights": {
+        "signups": 1.0,
+        "activated": 4.0,
+        "pqls": 25.0,
+        "sqls": 100.0,
+        "opportunities": 300.0
+      },
+      "contributions": {
+        "signups": 1450.0,
+        "activated": 2480.0,
+        "pqls": 3500.0,
+        "sqls": 4600.0,
+        "opportunities": 5700.0
+      },
+      "weighted_units": 17730.0,
+      "weighted_value": 354600.0
+    },
+    "trend": {
+      "impressions": 0.2,
+      "product_page_views": 0.1707,
+      "installs": 0.1698,
+      "signups": 0.1154,
+      "activated": 0.1071,
+      "pqls": 0.0769,
+      "sqls": -0.0213,
+      "opportunities": 0.0556,
+      "closed_won": 0.0
+    }
+  }
+}
