@@ -1,4 +1,4 @@
-# GrowthSpree Agent Skills 
+# GrowthSpree Agent Skills test
 
 GrowthSpree's library of agent skills for B2B SaaS growth marketing, packaged as Claude Code plugins.
 Each skill is a self-contained folder with a `SKILL.md` (agent instructions) and optional
